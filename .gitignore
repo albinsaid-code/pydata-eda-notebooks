@@ -1,0 +1,18 @@
+# Artefak Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Data hasil unduhan lokal (opsional: ikutkan jika dataset kecil)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Laporan sistem
+.DS_Store
+Thumbs.db
