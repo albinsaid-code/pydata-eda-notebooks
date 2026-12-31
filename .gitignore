@@ -16,3 +16,5 @@ data/processed/*
 # Laporan sistem
 .DS_Store
 Thumbs.db
+
+reports/figures/*.png
